@@ -1,0 +1,23 @@
+import React from 'react'
+import { assets } from '../assets/assets'
+
+const Dashboard = () => {
+  return (
+    <div className='min-h-screen'>
+        {/* Navbar for the Recruiter Panel */}
+        <div>
+            <div>
+                <img src={assets.logo} alt="" />
+                <div>
+                    <p>Welcome, GreatStack</p>
+                    <div>
+                        <img src={assets.company_icon} alt="" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  )
+}
+
+export default Dashboard
